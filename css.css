@@ -1,0 +1,40 @@
+body{
+    background:#181818;
+    color:white;
+    font-family:Arial;
+}
+
+.card{
+    width:500px;
+    margin:50px auto;
+    background:#252525;
+    padding:20px;
+    border-radius:12px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.bar{
+    margin-top:20px;
+    background:#555;
+    height:20px;
+}
+
+#progress{
+    width:0%;
+    height:100%;
+    background:#00ff88;
+}
