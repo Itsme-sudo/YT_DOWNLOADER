@@ -15,7 +15,7 @@ Select quality.
 Display download progress.
 Show status/errors.
 Automatically save downloads.
-
+Tip: use VLC Media for viewing mp3 into video
 # YT-DLP Web Downloader
 
 A hybrid Python + HTML/CSS/JavaScript web application using Flask and yt-dlp to download video or audio through a browser interface.
